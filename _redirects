@@ -1,5 +1,8 @@
-/backoffice  https://emil171.cytr.us/backoffice/  302!
-/backoffice/*  https://emil171.cytr.us/backoffice/:splat  302!
+/backoffice  https://emil171.cytr.us/backoffice/  200!
+/backoffice/*  https://emil171.cytr.us/backoffice/:splat  200!
+/backoffice-api/*  https://emil171.cytr.us/backoffice-api/:splat  200!
+/assets/logo.png  https://emil171.cytr.us/assets/logo.png  200!
+/uploads/avatars/*  https://emil171.cytr.us/uploads/avatars/:splat  200!
 /activate  https://emil171.cytr.us/api/users/verify  200!
 /reset-password  https://emil171.cytr.us/api/users/password-reset  200!
 /privacy  /index.html  200
