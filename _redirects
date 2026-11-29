@@ -1,3 +1,5 @@
+/backoffice  https://emil171.cytr.us/backoffice/  302!
+/backoffice/*  https://emil171.cytr.us/backoffice/:splat  302!
 /activate  https://emil171.cytr.us/api/users/verify  200!
 /reset-password  https://emil171.cytr.us/api/users/password-reset  200!
 /privacy  /index.html  200
