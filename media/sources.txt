@@ -1,0 +1,50 @@
+Dashboard previews — Ofitoo Flutter overview screen, December 2026, illustrative data.
+Bowl — adapted from https://images.unsplash.com/photo-1546069901-ba9599a7e63c
+Unsplash License https://unsplash.com/license
+Icons — Lucide, see lucide-LICENSE.txt.
+Typeface — Manrope, see manrope-LICENSE.txt.
+Video — Ofitoo dashboard and mobile/assets/training/{gym,dumbbell_curl}.webp. Animated examples use sample data.
+Narration — locally generated with Piper TTS, pl_PL-gosia-medium (CC0 dataset) and en_US-kristin-medium (public domain dataset).
+https://huggingface.co/rhasspy/piper-voices/tree/main/pl/pl_PL/gosia/medium
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/kristin/medium
+Timed narration transcripts — ofitoo-pl-wariant.vtt and ofitoo-en.vtt.
+Polish video — illustrated feature walkthrough, example data and Material Icons (Google, Apache 2.0).
+Anatomy stills — Ofitoo atlas, cropped and highlighted, BodyParts3D © The Database Center for Life Science (CC BY 4.0) via BodyExplorer by Johan Bellander. Only bp3d meshes shown.
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+https://github.com/JohanBellander/BodyExplorer
+https://creativecommons.org/licenses/by/4.0/
+Polish habits sequence — Flutter HabitsScreen, NotificationPanel and HabitCalendarDialog rendered with sample data. The film illustrates the arrival of a reminder.
+Polish closing shot — original animated 3D phone with the Flutter overview screen and sample data. Rendered with Three.js (MIT, see THREE-LICENSE.txt).
+Polish personalization spot — Flutter dashboard with example data. Original synthesized instrumental and sound effects. Monochrome logo from mobile/assets/images/logo-octopus-bw.png.
+Polish meal history — Flutter MealHistoryScreen rendered with fictional entries and Lucide product icons (ISC, https://lucide.dev/license). The import result shows Flutter TrainingPlanEditorScreen populated with sample exercises. The AI sequence uses Flutter TrainingScreen and the custom workout form with automated text entry, animated touch indicators and an example response from a test service.
+Polish active workout — Flutter TrainingSessionScreen, sample training plan, original dumbbell curl animation, recorded scroll and four rep selections with a touch overlay. Rest periods shortened for the demonstration.
+Polish meal grouping — Flutter MealHistoryScreen with example data. Animated touch indicators and selection outlines.
+Polish 3D anatomy sequence (01:34.5–01:41.5) — Ofitoo TrainingAnatomyScreen composited with the app’s Three.js viewer. Camera motion and selection highlights added for this film. This atlas sequence is shared under CC BY-SA 4.0.
+Ofitoo reference anatomy atlas
+
+Geometry adapted from BodyExplorer by Johan Bellander:
+https://github.com/JohanBellander/BodyExplorer
+Source revision: cd2a6391d31cf4da663304d671fae138adfd6b2d
+
+BodyParts3D, © The Database Center for Life Science,
+licensed under Creative Commons Attribution 4.0 International.
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+https://creativecommons.org/licenses/by/4.0/
+
+Additional geometry from Z-Anatomy by Gauthier Kervyn,
+licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+https://www.z-anatomy.com/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The combined, adapted geometry (model.bin.gz) is distributed under
+CC BY-SA 4.0. Changes: polygon reduction, coordinate conversion,
+quantization, binary packaging and grouping for regional selection.
+Source geometry and reproducible transformation scripts:
+scripts/anatomy/prepare-model.mjs (Ofitoo source tree).
+Anatomical identifiers and source of each mesh are in atlas.json.
+Reference labels and grouping are for navigation, not diagnosis.
+
+Renderer: Three.js, Copyright © 2010-2025 three.js authors, MIT.
+Full notice: THREE-LICENSE.txt.
+Polish training plan picker and activation — Flutter TrainingScreen, Trening dzielony AB plan details and TrainingPlanOverview with sample profile. Touch indicators added for the film.

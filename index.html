@@ -1,487 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Ofitoo – Nutrition & Wellness App</title>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-  <link rel="icon" type="image/png" href="favicon.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141414">
+  <title>Ofitoo – Nutrition &amp; Fitness Tracker</title>
+  <meta name="description" content="Log meals, track workouts and see your daily progress in one app. Customize your dashboard to fit your routine.">
+  <link rel="canonical" href="https://ofitoo.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ofitoo.com/">
+  <meta property="og:title" content="Ofitoo – Nutrition &amp; Fitness Tracker">
+  <meta property="og:description" content="Log meals, track workouts and see your daily progress in one app. Customize your dashboard to fit your routine.">
+  <meta property="og:image" content="https://ofitoo.com/media/share-en.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://ofitoo.com/">
+  <link rel="alternate" hreflang="pl" href="https://ofitoo.com/index_pl">
+  <script src="site.js" defer></script>
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/style.css">
 </head>
-<body class="bg-gray-900 text-gray-200 font-sans min-h-screen flex flex-col">
-  <div class="max-w-5xl mx-auto px-6 py-12 flex-grow">
-    <header class="flex flex-col md:flex-row justify-between items-center mb-8 space-y-4 md:space-y-0">
-      <div class="flex items-center space-x-3 order-1 md:order-2">
-        <span class="text-3xl grayscale-0" title="English">🇺🇸</span>
-        <span class="text-gray-600">|</span>
-        <a href="index_pl.html" class="text-3xl grayscale hover:grayscale-0 transition" title="Polski">🇵🇱</a>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/index.html"><img src="/media/octopus.webp" alt=""><img src="/logo-ofitoo-bw.png" alt="Ofitoo"></a>
+      <nav id="navigation">
+        <a href="#features">Features</a>
+        <a href="#preview">App preview</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="tools">
+        <a class="language" href="index_pl.html" hreflang="pl" aria-label="Polski"><svg aria-hidden="true"><use href="media/icons.svg#globe"/></svg>PL</a>
+        <a class="button" href="#access">Get early access <svg aria-hidden="true"><use href="media/icons.svg#arrow-up-right"/></svg></a>
+        <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg aria-hidden="true"><use href="media/icons.svg#menu"/></svg></button>
       </div>
-      <div class="flex items-center space-x-2 order-2 md:order-1">
-        <img src="ofitoo-app-icon.png" alt="Ofitoo App Icon"
-             class="w-20 h-20 select-none"
-             draggable="false">
-        <img src="logo-ofitoo-bw.png" alt="Ofitoo"
-             class="h-10 select-none"
-             draggable="false">
+    </div>
+  </header>
+  <dialog aria-label="Ofitoo · 44 s">
+    <button class="close" aria-label="Close video" autofocus>×</button>
+    <video controls playsinline preload="none" aria-label="A day with Ofitoo. Barcode scanning, calorie tracking, steps, water, workouts and dashboard layout.">
+      <track kind="captions" src="media/ofitoo-en.vtt" srclang="en" label="English">
+    </video>
+  </dialog>
+  <main>
+    <section class="hero">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="label">Nutrition &amp; fitness app</p>
+          <h1>Eat smarter.<br><em>Move more.</em></h1>
+          <p class="intro">Track meals, workouts and daily habits in one app. Build a dashboard that puts your goals first.</p>
+          <div class="actions">
+            <a class="button" href="#access">Get early access <svg aria-hidden="true"><use href="media/icons.svg#arrow-right"/></svg></a>
+            <a class="watch" href="media/ofitoo-en.mp4" aria-haspopup="dialog">
+              <svg aria-hidden="true"><use href="media/icons.svg#play"/></svg>
+              Watch demo <span>44 s</span>
+            </a>
+          </div>
+        </div>
+        <div class="scene">
+          <div class="sun"></div>
+          <div class="phone">
+            <div class="screen"><img src="media/dashboard-en.webp" alt="Ofitoo dashboard showing calories, steps, water, exercise and heart rate"></div>
+          </div>
+          <div class="float meal" aria-hidden="true">
+            <img src="media/bowl.webp" alt="">
+            <div>Lunch<strong>520 <small>kcal</small></strong></div>
+          </div>
+          <div class="float steps" aria-hidden="true">
+            <span><svg aria-hidden="true"><use href="media/icons.svg#footprints"/></svg></span>
+            <div>Steps<strong>8,240</strong></div>
+          </div>
+        </div>
       </div>
-    </header>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+    </section>
+    <section class="features" id="features" aria-label="Features">
+      <div class="wrap">
+        <article>
+          <svg aria-hidden="true"><use href="media/icons.svg#salad"/></svg>
+          <h2>Food diary</h2>
+          <p>Track calories and macros for every meal.</p>
+        </article>
+        <article>
+          <svg aria-hidden="true"><use href="media/icons.svg#scan-barcode"/></svg>
+          <h2>Smart scanning</h2>
+          <p>Scan a barcode or estimate portions from a photo.</p>
+        </article>
+        <article>
+          <svg aria-hidden="true"><use href="media/icons.svg#dumbbell"/></svg>
+          <h2>Workout tracking</h2>
+          <p>Plan your workouts and log sets and reps.</p>
+        </article>
+        <article>
+          <svg aria-hidden="true"><use href="media/icons.svg#chart-no-axes-combined"/></svg>
+          <h2>Progress charts</h2>
+          <p>See how your weight and daily habits change over time.</p>
+        </article>
+      </div>
+    </section>
+    <section id="preview" class="wrap block">
+      <p class="label">App preview</p>
+      <h2>Your day at a glance</h2>
+      <div class="demo">
+        <details name="preview" open>
+          <summary><em>01</em>Calories &amp; macros<svg aria-hidden="true"><use href="media/icons.svg#chevron-down"/></svg></summary>
+          <p>Add a meal to see how many calories you have left and how much protein, fat and carbohydrate you’ve eaten today.</p>
+          <div class="crop"><img loading="lazy" src="media/dashboard-en.webp" alt="Calories &amp; macros"></div>
+        </details>
+        <details name="preview">
+          <summary><em>02</em>Steps &amp; water<svg aria-hidden="true"><use href="media/icons.svg#chevron-down"/></svg></summary>
+          <p>Check your step count after a walk. Double-tap the water card to add water without leaving your dashboard.</p>
+          <div class="crop"><img loading="lazy" src="media/dashboard-en.webp" alt="Steps &amp; water"></div>
+        </details>
+        <details name="preview">
+          <summary><em>03</em>Workouts &amp; heart rate<svg aria-hidden="true"><use href="media/icons.svg#chevron-down"/></svg></summary>
+          <p>Record your activity and check your latest heart rate reading. Move the cards you use most to the top of your dashboard.</p>
+          <div class="crop"><img loading="lazy" src="media/dashboard-en.webp" alt="Workouts &amp; heart rate"></div>
+        </details>
+      </div>
+    </section>
+    <section id="faq" class="wrap block">
+      <h2>FAQ</h2>
       <div>
-        <h1
-                class="text-4xl md:text-5xl font-extrabold text-gray-200 mb-4 select-none"
-                style="text-shadow: 4px 4px 6px rgba(215, 215, 0, 0.3);"
-        >
-          Track your nutrition & exercise with <span class="text-orange-500">Ofitoo</span>
-        </h1>
-        <p class="text-lg mb-6 text-gray-100">Welcome to Ofitoo — a wellness app crafted for you. Personalized overviews, instant product scanning, and flexible features powered by modular plugins.</p>
-
-        <form
-                action="https://formspree.io/f/mjkrrnbd"
-                method="POST"
-                class="flex flex-col sm:flex-row gap-3 max-w-md"
-        >
-
-          <input
-                  type="email"
-                  name="email"
-                  placeholder="Enter your email"
-                  required
-                  class="select-none w-full px-4 py-2 rounded-md border border-gray-300 text-black placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-orange-400"
-          />
-
-          <button
-                  type="submit"
-                  class="select-none bg-orange-500 border-2 border-orange-500 text-white text-sm px-4 py-2 rounded-md font-bold hover:bg-orange-600 transition shadow-md whitespace-nowrap"
-          >
-            Burn kcal
-          </button>
+        <details>
+          <summary>How do I get access?<svg aria-hidden="true"><use href="media/icons.svg#plus"/></svg></summary>
+          <p>Join the early access list below. We’ll email you when you can start using the mobile app.</p>
+        </details>
+        <details>
+          <summary>Can I log in on the website?<svg aria-hidden="true"><use href="media/icons.svg#plus"/></svg></summary>
+          <p>For now, you can sign in to your account in the mobile app. We plan to add browser access in the future.</p>
+        </details>
+        <details>
+          <summary>Can I share my diary with a coach?<svg aria-hidden="true"><use href="media/icons.svg#plus"/></svg></summary>
+          <p>Yes. In the app’s shared access settings you choose who can access your data and which permissions they have. You can revoke access at any time.</p>
+        </details>
+      </div>
+    </section>
+    <section id="access">
+      <div class="wrap block">
+        <h2>Get early access to <em>Ofitoo</em></h2>
+        <p>Leave your email and we’ll let you know when you can join.</p>
+        <form action="https://formspree.io/f/mjkrrnbd" method="post">
+          <input type="email" name="email" autocomplete="email" required placeholder="Your email address" aria-label="E-mail">
+          <button class="button">Join the list<svg aria-hidden="true"><use href="media/icons.svg#arrow-right"/></svg></button>
         </form>
-
-
-        <ul class="mt-8 space-y-2 text-gray-300">
-          <li>✅ Log food and exercise in seconds</li>
-          <li>✅ Smash your health goals with smart tracking</li>
-          <li>✅ Get inspired with recipes and tips</li>
-          <li>✅ Stay motivated with clear progress insights</li>
-        </ul>
-        <br>
-        <p>Contact us: <a href="mailto:support@ofitoo.com" class="text-yellow-500 font-medium hover:underline" draggable="false">support@ofitoo.com</a></p>
+        <p role="status"></p>
+        <a href="privacy.html">Privacy policy</a>
       </div>
-
-
-
-      <div class="text-center mx-auto">
-        <img src="overview.jpeg" alt="Ofitoo App Overview" class="mx-auto rounded-xl shadow-lg select-none max-w-sm md:max-w-lg" draggable="false">
-      </div>
-
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/index.html"><img src="/media/octopus.webp" alt=""><img src="/logo-ofitoo-bw.png" alt="Ofitoo"></a>
+    <a href="mailto:support@ofitoo.com">support@ofitoo.com</a>
+    <div>
+      <a href="https://www.instagram.com/ofitoo.app/">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=61577367539386">Facebook</a>
+      <a href="https://www.tiktok.com/@ofitoo.app">TikTok</a>
+      <a href="https://x.com/OfitooApp">X</a>
+      <a href="https://www.linkedin.com/company/ofitoo">LinkedIn</a>
     </div>
-
-    <!-- Features Grid Section -->
-    <div class="mt-12">
-      <h2 class="text-3xl md:text-4xl font-bold text-center text-orange-500 mb-16">Explore Features</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-
-        <!-- Rapid Logging -->
-        <div class="bg-gray-700/50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all border border-gray-600 flex flex-col items-center text-center">
-          <div class="mb-6">
-            <img src="lista-posilkow.jpeg" alt="Ofitoo Food Log" class="rounded-xl shadow-md max-w-[220px] select-none" draggable="false">
-          </div>
-          <h3 class="text-xl font-bold text-orange-400 mb-3">Lightning Fast</h3>
-          <p class="text-gray-300 text-sm">Log products significantly faster than in any other app. Our optimized workflow and instant scanner save you time every single day.</p>
-        </div>
-
-        <!-- About Section (Centered at the bottom) -->
-        <div class="bg-gray-700/50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all border border-gray-600 flex flex-col items-center text-center">
-          <div class="mb-6">
-            <img src="product-sheet.jpeg" alt="Skaner Ofitoo" class="rounded-xl shadow-md max-w-[220px] select-none" draggable="false">
-          </div>
-          <h3 class="text-xl font-bold text-orange-400 mb-3">Product Detail Sheet</h3>
-          <p class="text-gray-300 text-sm">Customize your products, combine them in products, share them with friends.</p>
-        </div>
-
-        <!-- Advanced Search -->
-        <div class="bg-gray-700/50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all border border-gray-600 flex flex-col items-center text-center">
-          <div class="mb-6">
-            <img src="skaner-produktow.jpeg" alt="Ofitoo Scanner" class="rounded-xl shadow-md max-w-[220px] select-none" draggable="false">
-          </div>
-          <h3 class="text-xl font-bold text-orange-400 mb-3">Multi-Search</h3>
-          <p class="text-gray-300 text-sm">Find products your way. Scan QR & Barcodes, and use advanced AI meal recognition from photos.</p>
-        </div>
-
-        <!-- Calendar -->
-        <div class="bg-gray-700/50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all border border-gray-600 flex flex-col items-center text-center">
-          <div class="mb-6">
-            <img src="dodawanie-treningow.jpeg" alt="Ofitoo Calendar" class="rounded-xl shadow-md max-w-[220px] select-none" draggable="false">
-          </div>
-          <h3 class="text-xl font-bold text-orange-400 mb-3">Adding workouts, steps, and weight</h3>
-          <p class="text-gray-300 text-sm">Enter your workouts/steps/weight manually if your tracker is not integrated with the app.</p>
-        </div>
-
-        <!-- Plugins -->
-        <div class="bg-gray-700/50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all border border-gray-600 flex flex-col items-center text-center">
-          <div class="mb-6">
-            <img src="ofitoo-plugins.png" alt="Ofitoo Plugins" class="rounded-xl shadow-md max-w-[180px] select-none" draggable="false">
-          </div>
-          <h3 class="text-xl font-bold text-orange-400 mb-3">Modular Plugins</h3>
-          <p class="text-gray-300 text-sm">Customize your experience. Enable only the features you need, such as: fitness calculators, habit tracker, or dedicated training plans.</p>
-        </div>
-
-        <!-- Notifications -->
-        <div class="bg-gray-700/50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all border border-gray-600 flex flex-col items-center text-center">
-          <div class="mb-6">
-            <img src="wykres-krokow.jpeg" alt="Ofitoo Progress Tracking" class="rounded-xl shadow-md max-w-[220px] select-none" draggable="false">
-          </div>
-          <h3 class="text-xl font-bold text-orange-400 mb-3">Track Your Progress</h3>
-          <p class="text-gray-300 text-sm">Monitor your journey with customizable charts. Track workouts, heart rate, weight, steps, and more to see your results clearly.</p>
-        </div>
-
-        <!-- Integrations -->
-        <div class="bg-gray-700/50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all border border-gray-600 flex flex-col items-center text-center">
-          <div class="mb-6">
-            <img src="integracje.jpeg" alt="Ofitoo Integrations" class="rounded-xl shadow-md max-w-[220px] select-none" draggable="false">
-          </div>
-          <h3 class="text-xl font-bold text-orange-400 mb-3">External Services</h3>
-          <p class="text-gray-300 text-sm">Sync with Google Health, and Garmin in the future, to keep all data in one place.</p>
-        </div>
-
-        <!-- Profile -->
-        <div class="bg-gray-700/50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all border border-gray-600 flex flex-col items-center text-center">
-          <div class="mb-6">
-            <img src="konfiguracja-listy-posilkow.jpeg" alt="Ofitoo Settings" class="rounded-xl shadow-md max-w-[220px] select-none" draggable="false">
-          </div>
-          <h3 class="text-xl font-bold text-orange-400 mb-3">Personalize your apps</h3>
-          <p class="text-gray-300 text-sm">Configure the application to meet your requirements.<</p>
-        </div>
-
-        <!-- Family Sharing -->
-        <div class="bg-gray-700/50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all border border-gray-600 flex flex-col items-center text-center">
-          <div class="mb-6">
-            <img src="nadawanie-uprawnien-shared-permission.jpeg" alt="Ofitoo Coach Support" class="rounded-xl shadow-md max-w-[220px] select-none" draggable="false">
-          </div>
-          <h3 class="text-xl font-bold text-orange-400 mb-3">Coach & Community Support</h3>
-          <p class="text-gray-300 text-sm">Share your data with a coach or partner. Our system allows not just viewing, but also collaborative editing of meal and activity history.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <footer class="border-t border-gray-700 text-center text-sm text-gray-400 py-12">
-    <div class="max-w-4xl mx-auto mb-10 px-6">
-      <div class="flex flex-col sm:flex-row justify-center items-center gap-8">
-        <!-- Apple App Store -->
-        <div class="flex items-center space-x-4 bg-gray-700/30 px-6 py-3 rounded-2xl border border-gray-600 w-full sm:w-auto">
-          <img src="ios-icon.png" alt="Apple Store" class="w-10 h-10">
-          <div class="text-left">
-            <p class="text-xs text-gray-400 uppercase tracking-widest">Soon on</p>
-            <p class="text-lg font-bold text-white">iOS</p>
-          </div>
-        </div>
-        <!-- Google Play Store -->
-        <div class="flex items-center space-x-4 bg-gray-700/30 px-6 py-3 rounded-2xl border border-gray-600 w-full sm:w-auto">
-          <img src="google-icon.png" alt="Google Play" class="w-10 h-10">
-          <div class="text-left">
-            <p class="text-xs text-gray-400 uppercase tracking-widest">Soon on</p>
-            <p class="text-lg font-bold text-white">Android</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="flex justify-center space-x-8">
-      <a href="https://www.facebook.com/profile.php?id=61577367539386" target="_blank" aria-label="Facebook" draggable="false" class="transition transform hover:scale-110">
-        <img src="fb-icon.png" alt="Facebook" class="w-10 h-10">
-      </a>
-      <a href="https://www.instagram.com/ofitoo.app/" target="_blank" aria-label="Instagram" draggable="false" class="text-gray-400 hover:text-orange-400 transition transform hover:scale-110">
-        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-2a1.5 1.5 0 100 3 1.5 1.5 0 000-3z"/>
-        </svg>
-      </a>
-      <a href="https://www.tiktok.com/@ofitoo.app" target="_blank" aria-label="TikTok" draggable="false" class="text-gray-400 hover:text-orange-400 transition transform hover:scale-110">
-        <svg class="w-9 h-9" viewBox="0 0 256 256" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-          <path d="M232 64.004c-26.51 0-48-21.49-48-48h-40v160.004c0 22.091-17.909 40-40 40s-40-17.909-40-40 17.909-40 40-40c6.98 0 13.531 1.783 19.23 4.91V120.41c-6.13-1.346-12.5-2.072-19.23-2.072-44.183 0-80 35.817-80 80s35.817 80 80 80 80-35.817 80-80V88.318c13.006 9.267 28.828 14.686 46 15.686v-40Z"/>
-        </svg>
-      </a>
-      <a href="https://x.com/OfitooApp" target="_blank" aria-label="Twitter / X" draggable="false" class="text-gray-400 hover:text-orange-400 transition transform hover:scale-110">
-        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M20.29 4.2h-3.67l-4.37 5.37-4.51-5.37H2l6.92 8.24L2.19 19.8h3.66l4.65-5.71 4.8 5.71H22l-7.24-8.62L20.29 4.2z"/>
-        </svg>
-      </a>
-      <a href="https://www.linkedin.com/company/ofitoo" target="_blank" aria-label="LinkedIn" draggable="false" class="text-gray-400 hover:text-orange-400 transition transform hover:scale-110">
-        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8.98h5V24H0V8.98zM7.5 8.98H12v2.05h.07c.62-1.17 2.14-2.4 4.43-2.4 4.74 0 5.61 3.12 5.61 7.17V24h-5V16.2c0-1.86-.03-4.25-2.59-4.25-2.59 0-2.99 2.02-2.99 4.1V24h-5V8.98z"/>
-        </svg>
-      </a>
-    </div>
-    <div class="mt-4">
-      <a href="/privacy" class="text-gray-400 hover:text-orange-400 transition hover:underline focus:outline-none">Privacy Policy</a>
-    </div>
-    <p class="mt-2 text-xs select-none">© 2025 Ofitoo. All rights reserved.</p>
-
-    <!-- Privacy Policy Modal -->
-    <div id="privacy-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden bg-black bg-opacity-75 p-4 backdrop-blur-sm">
-      <div class="bg-gray-800 rounded-2xl shadow-2xl max-w-3xl w-full max-h-full flex flex-col border border-gray-700 overflow-hidden relative">
-        <div class="flex items-center justify-between p-6 border-b border-gray-700 sticky top-0 bg-gray-800 z-10">
-          <h2 class="text-2xl font-bold text-white">Privacy & Policy</h2>
-          <a id="close-privacy-btn" href="#" class="text-gray-400 hover:text-white transition">
-            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-            </svg>
-          </a>
-        </div>
-        <div class="flex-grow p-8 overflow-y-auto text-left space-y-8 custom-scrollbar">
-          <div class="border-l-4 border-orange-500 pl-4 py-2">
-            <h1 class="text-3xl font-extrabold text-white mb-2">Privacy Policy</h1>
-            <p class="text-gray-400 text-sm">Last updated: January 2026</p>
-          </div>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">1. Company Information</h3>
-            <p class="text-gray-300 leading-relaxed">
-              Ofitoo is operated by Maciej Blankenburg - IT<br>
-              NIP: 7272872692<br>
-              Website: <a href="https://ofitoo.com" class="text-blue-400 hover:underline">https://ofitoo.com</a><br>
-              Contact: <a href="mailto:support@ofitoo.com" class="text-blue-400 hover:underline">support@ofitoo.com</a>
-            </p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">2. Garmin Data Management</h3>
-            <p class="text-gray-300 leading-relaxed mb-4">
-              To manage your personal data collected by Garmin, please visit the official Garmin Data Management portal:
-              <a href="https://www.garmin.com/en-GB/account/datamanagement/" class="text-blue-400 hover:underline break-all" target="_blank">https://www.garmin.com/en-GB/account/datamanagement/</a>
-            </p>
-            <p class="text-gray-300 leading-relaxed">
-              Ofitoo does not use your Garmin data for personal purposes. All fitness and health data synchronized from Garmin is used exclusively to provide you with insights, calculations, and tracking within the Ofitoo application.
-            </p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">3. Information We Collect</h3>
-            <p class="text-gray-300 leading-relaxed mb-3">We collect the following types of information:</p>
-            <ul class="list-disc list-inside text-gray-300 space-y-2">
-              <li><span class="font-semibold text-white">Personal Information:</span> name, email address, date of birth, gender</li>
-              <li><span class="font-semibold text-white">Biometric Data:</span> weight, height, body measurements</li>
-              <li><span class="font-semibold text-white">Health & Fitness Data:</span> calorie intake, physical activity, workout data, nutrition information</li>
-              <li><span class="font-semibold text-white">Device Data:</span> fitness tracker data, including heart rate, steps, GPS location, speed, altitude, and other metrics from connected devices</li>
-              <li><span class="font-semibold text-white">Usage Data:</span> how you interact with our app and services</li>
-            </ul>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">4. Third-Party Integrations</h3>
-            <div class="bg-gray-700/50 p-6 rounded-xl border border-gray-600 space-y-4">
-              <h4 class="font-bold text-white text-lg">Garmin Connect Integration:</h4>
-              <p class="text-gray-300 leading-relaxed">
-                When you connect your Garmin device or Garmin Connect account to Ofitoo, we collect and process the following data:
-              </p>
-              <ul class="list-disc list-inside text-gray-400 space-y-1 ml-4">
-                <li>Activity data (steps, distance, calories burned)</li>
-                <li>Heart rate and other biometric measurements</li>
-                <li>GPS location data during workouts</li>
-                <li>Sleep data and stress levels</li>
-                <li>Workout summaries and exercise details</li>
-              </ul>
-              <p class="text-gray-300 leading-relaxed">This data is used solely to:</p>
-              <ul class="list-disc list-inside text-gray-400 space-y-1 ml-4">
-                <li>Display your fitness metrics within the Ofitoo app</li>
-                <li>Calculate your daily calorie balance</li>
-                <li>Provide personalized fitness recommendations</li>
-                <li>Track your progress toward health goals</li>
-              </ul>
-              <p class="text-gray-300 leading-relaxed italic">
-                Ofitoo uses your Garmin data exclusively for the purpose of providing its core fitness services. No personal use of this data is made.
-              </p>
-            </div>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">5. How We Use Your Information</h3>
-            <ul class="list-disc list-inside text-gray-300 space-y-2">
-              <li>Provide and maintain our fitness tracking services</li>
-              <li>Calculate calorie intake and expenditure</li>
-              <li>Generate personalized workout plans and nutrition recommendations</li>
-              <li>Analyze your progress and provide statistics</li>
-              <li>Improve our services and develop new features</li>
-              <li>Communicate with you about your account and our services</li>
-              <li>Ensure the security and integrity of our platform</li>
-            </ul>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">6. Data Sharing and Disclosure</h3>
-            <p class="text-gray-300 leading-relaxed mb-4">
-              We do not sell your personal information. We may share your data only in the following circumstances:
-            </p>
-            <ul class="list-disc list-inside text-gray-300 space-y-2">
-              <li>With your explicit consent</li>
-              <li>With service providers who assist in operating our platform (e.g., cloud hosting, analytics)</li>
-              <li>To comply with legal obligations or protect our legal rights</li>
-              <li>With friends you connect with in the app, according to the permissions you grant</li>
-            </ul>
-            <p class="mt-4 text-gray-400 text-sm italic">
-              Third-party service providers are contractually obligated to protect your data and use it only for the purposes we specify.
-            </p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">7. Data Security</h3>
-            <p class="text-gray-300 mb-3">We implement industry-standard security measures to protect your personal information:</p>
-            <ul class="list-disc list-inside text-gray-300 space-y-2">
-              <li>All data transmission is encrypted using TLS/SSL protocols</li>
-              <li>Secure authentication using JWT tokens and OAuth2</li>
-              <li>Regular security audits and updates</li>
-              <li>Access controls and monitoring systems</li>
-            </ul>
-            <p class="mt-4 text-gray-400 text-sm italic">However, no method of transmission over the Internet is 100% secure, and we cannot guarantee absolute security.</p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">8. Data Retention</h3>
-            <p class="text-gray-300 leading-relaxed">
-              We retain your personal data for as long as necessary to provide our services, comply with legal obligations, and resolve disputes.
-              When you delete your account, we will delete or anonymize your personal information within 30 days, except where we are required to retain it for legal purposes.
-            </p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">9. Your Rights (GDPR/RODO)</h3>
-            <p class="text-gray-300 mb-3">Under GDPR and Polish data protection law, you have the following rights:</p>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-gray-300">
-              <div class="bg-gray-700/30 p-3 rounded-lg border border-gray-600">• Right to Access</div>
-              <div class="bg-gray-700/30 p-3 rounded-lg border border-gray-600">• Right to Rectification</div>
-              <div class="bg-gray-700/30 p-3 rounded-lg border border-gray-600">• Right to Erasure</div>
-              <div class="bg-gray-700/30 p-3 rounded-lg border border-gray-600">• Right to Restriction</div>
-              <div class="bg-gray-700/30 p-3 rounded-lg border border-gray-600">• Right to Data Portability</div>
-              <div class="bg-gray-700/30 p-3 rounded-lg border border-gray-600">• Right to Object</div>
-              <div class="bg-gray-700/30 p-3 rounded-lg border border-gray-600">• Right to Withdraw Consent</div>
-            </div>
-            <p class="mt-4 text-gray-300">To exercise any of these rights, please contact us at <a href="mailto:support@ofitoo.com" class="text-blue-400 hover:underline">support@ofitoo.com</a>.</p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">10. International Data Transfers</h3>
-            <p class="text-gray-300 leading-relaxed">
-              Your data may be transferred to and processed in countries outside the European Economic Area (EEA). We ensure appropriate safeguards are in place, including Standard Contractual Clauses approved by the European Commission and technical security measures.
-            </p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">11. Cookies and Tracking Technologies</h3>
-            <p class="text-gray-300 leading-relaxed">
-              We use cookies to maintain your session, remember preferences, and analyze app usage. You can control cookies through your device settings, but disabling them may affect app functionality.
-            </p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">12. Children's Privacy</h3>
-            <p class="text-gray-300 leading-relaxed">
-              Our service is not intended for children under 16 years of age. We do not knowingly collect personal information from children. If we discover that we have collected data from a child without parental consent, we will delete it immediately.
-            </p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">13. Changes to This Privacy Policy</h3>
-            <p class="text-gray-300 leading-relaxed">
-              We may update this policy to reflect changes in practices or legal requirements. We will notify you of material changes by posting the updated policy in the app or sending an email. Your continued use of Ofitoo constitutes acceptance of the updated policy.
-            </p>
-          </section>
-
-          <section>
-            <h3 class="text-xl font-bold text-orange-400 mb-3">14. Legal Basis for Processing (GDPR)</h3>
-            <ul class="list-disc list-inside text-gray-300 space-y-2">
-              <li><span class="font-semibold text-white">Consent:</span> You have given explicit consent</li>
-              <li><span class="font-semibold text-white">Contract:</span> Necessary to fulfill our service agreement</li>
-              <li><span class="font-semibold text-white">Legitimate Interests:</span> To improve services and ensure security</li>
-              <li><span class="font-semibold text-white">Legal Obligation:</span> To comply with applicable laws</li>
-            </ul>
-          </section>
-
-          <div class="border-t border-gray-700 pt-8 mt-12">
-            <h3 class="text-2xl font-bold text-white mb-4">Contact Us</h3>
-            <p class="text-gray-300 leading-relaxed">
-              If you have any questions about this Privacy Policy, please contact us:<br><br>
-              <span class="font-bold">Maciej Blankenburg - IT</span><br>
-              Email: <a href="mailto:support@ofitoo.com" class="text-blue-400 hover:underline">support@ofitoo.com</a><br>
-              Website: <a href="https://ofitoo.com" class="text-blue-400 hover:underline">https://ofitoo.com</a><br>
-              NIP: 7272872692<br><br>
-              For GDPR-related inquiries, you also have the right to lodge a complaint with the Polish Data Protection Authority (UODO).
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <style>
-      .custom-scrollbar::-webkit-scrollbar { width: 8px; }
-      .custom-scrollbar::-webkit-scrollbar-track { background: #1f2937; }
-      .custom-scrollbar::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 4px; }
-      .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #6b7280; }
-      
-      /* Ensure scrollability on mobile and touch devices */
-      .custom-scrollbar {
-        -webkit-overflow-scrolling: touch;
-        overflow-y: auto;
-      }
-
-      /* Fix for mobile viewports where flex centering can push content off-screen */
-      @media (max-width: 640px) {
-        #privacy-modal {
-          align-items: flex-start;
-        }
-      }
-    </style>
-
-    <script>
-      function openPrivacyModal() {
-        const modal = document.getElementById('privacy-modal');
-        modal.classList.remove('hidden');
-        document.body.style.overflow = 'hidden';
-      }
-      function closePrivacyModal() {
-        const modal = document.getElementById('privacy-modal');
-        modal.classList.add('hidden');
-        document.body.style.overflow = 'auto';
-      }
-      function syncPrivacyFromUrl() {
-        const isPrivacyPath = window.location.pathname === '/privacy' || window.location.pathname === '/privacy/';
-        const isPrivacyHash = window.location.hash === '#privacy';
-        if (isPrivacyPath || isPrivacyHash) {
-          openPrivacyModal();
-        } else {
-          closePrivacyModal();
-        }
-      }
-
-      window.addEventListener('load', syncPrivacyFromUrl);
-      window.addEventListener('hashchange', syncPrivacyFromUrl);
-      window.addEventListener('popstate', syncPrivacyFromUrl);
-
-      // Close modal on click outside
-      window.onclick = function(event) {
-        const modal = document.getElementById('privacy-modal');
-        if (event.target === modal) {
-          if (history.pushState) {
-            history.pushState(null, '', '/');
-            syncPrivacyFromUrl();
-          } else {
-            window.location.hash = '';
-          }
-        }
-      }
-
-      // Close button behavior (prevent full reload)
-      const closeBtn = document.getElementById('close-privacy-btn');
-      if (closeBtn) {
-        closeBtn.addEventListener('click', function(e) {
-          e.preventDefault();
-          if (history.pushState) {
-            history.pushState(null, '', '/');
-            syncPrivacyFromUrl();
-          } else {
-            window.location.hash = '';
-          }
-        });
-      }
-    </script>
   </footer>
 </body>
 </html>

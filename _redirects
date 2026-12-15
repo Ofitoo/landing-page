@@ -5,5 +5,5 @@
 /uploads/avatars/*  https://emil171.cytr.us/uploads/avatars/:splat  200!
 /activate  https://emil171.cytr.us/api/users/verify  200!
 /reset-password  https://emil171.cytr.us/api/users/password-reset  200!
-/privacy  /index.html  200
-/privacy/  /index.html  200
+/privacy  /privacy.html  200
+/privacy/  /privacy.html  200
